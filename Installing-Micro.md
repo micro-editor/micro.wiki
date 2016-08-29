@@ -10,7 +10,7 @@ If you are on OSX, you can install micro using Homebrew:
 
 ```sh
 brew tap zyedidia/micro
-brew install --devel micro
+brew install micro
 ```
 
 #### Arch Linux
