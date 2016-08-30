@@ -19,6 +19,7 @@ If you are on Arch Linux, you can install micro using the AUR:
 
 ```sh
 wget https://aur.archlinux.org/cgit/aur.git/snapshot/micro-git.tar.gz
+tar xzf micro-git.tar.gz
 cd micro-git
 makepkg -si
 ```
