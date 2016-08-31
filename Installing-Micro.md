@@ -1,4 +1,4 @@
-The readme provides quick instructions for installing micro either by downloading the binaries (if you don't have Go installed on you system), or by using `go get` to build micro from source.
+The readme provides quick instructions for installing micro either by downloading the binaries (if you don't have Go installed on your system), or by using `go get` to build micro from source.
 
 This page will contain some explanation for installation with package managers, and also how the makefile that comes with micro works.
 
