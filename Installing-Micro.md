@@ -9,7 +9,6 @@ This page will contain some explanation for installation with package managers, 
 If you are on OSX, you can install micro using Homebrew:
 
 ```sh
-brew tap zyedidia/micro
 brew install micro
 ```
 
