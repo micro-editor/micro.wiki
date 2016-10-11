@@ -9,13 +9,13 @@ There is a script which can install micro for you by downloading the latest preb
 To run it, just pass in the os you are running and the installation directory:
 
 ```
-$ ./install_micro.sh osx ~/bin
+$ ./install_micro.sh linux64 ~/bin
 ```
 
 or if you don't want to download the script:
 
 ```
-$ curl -sL https://gist.githubusercontent.com/zyedidia/d4acfcc6acf2d0d75e79004fa5feaf24/raw/25924d76d8cd54e55dccec877c1b383cdf0e3dce/install_micro.sh | bash -s osx ~/bin
+$ curl -sL https://gist.githubusercontent.com/zyedidia/d4acfcc6acf2d0d75e79004fa5feaf24/raw/25924d76d8cd54e55dccec877c1b383cdf0e3dce/install_micro.sh | bash -s linux64 ~/bin
 ```
 
 NOTE: You must have Python installed to run the script (Python is used to fetch the latest version of micro).
