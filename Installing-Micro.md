@@ -15,7 +15,7 @@ $ ./install_micro.sh linux64 ~/bin
 or if you don't want to download the script:
 
 ```
-$ curl -sL https://gist.githubusercontent.com/zyedidia/d4acfcc6acf2d0d75e79004fa5feaf24/raw/25924d76d8cd54e55dccec877c1b383cdf0e3dce/install_micro.sh | bash -s linux64 ~/bin
+$ curl -sL https://gist.githubusercontent.com/zyedidia/d4acfcc6acf2d0d75e79004fa5feaf24/raw/a43e603e62205e1074775d756ef98c3fc77f6f8d/install_micro.sh | bash -s linux64 ~/bin
 ```
 
 ## Package Managers
