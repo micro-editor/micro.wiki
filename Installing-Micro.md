@@ -50,6 +50,17 @@ cd crux-ports-git/micro
 pkgmk -i
 ```
 
+#### Termux for Android 5+
+
+
+* Install open-source terminal environment Termux (https://termux.com)
+* Install micro using Termux's Apt package manager:
+
+```
+apt update
+apt install micro
+```
+
 ## Makefile
 
 The Makefile (which can be viewed [here](https://github.com/zyedidia/micro/blob/master/Makefile)) tries to be as simple as possible.
