@@ -67,11 +67,9 @@ The Makefile (which can be viewed [here](https://github.com/zyedidia/micro/blob/
 
 Here is an overview of the Makefile and what each command does:
 
-`make deps` makes sure that all of micro's dependencies are installed.
+`make update` updates micro's source code and all of the dependencies.
 
 `make runtime` downloads and installs [github.com/jteeuwen/go-bindata/](https://github.com/jteeuwen/go-bindata/) and then uses that to create the `runtime.go` file from the `runtime/` directory. This file is used so that the `runtime/` directory (containing micro's default runtime files such as colorschemes and plugins) is embedded inside the micro binary.
-
-`make tcell` simply pulls from the tcell package that should be installed to make sure the version of tcell being used is up-to-date.
 
 `make build` runs `make deps` and `make tcell` and then builds micro and links in the correct version (the current commit hash) and places the binary in the current directory.
 
