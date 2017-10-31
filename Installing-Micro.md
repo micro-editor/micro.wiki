@@ -4,19 +4,15 @@ This page will contain some explanation for installation with package managers, 
 
 ## Installation script
 
-There is a script which can install micro for you by downloading the latest prebuilt binary. You can find it [here](https://gist.github.com/zyedidia/d4acfcc6acf2d0d75e79004fa5feaf24).
+There is a great script which can install micro for you by downloading the latest prebuilt binary. You can find it at https://getmic.ro (the github repo for it is [here](https://github.com/benweissmann/getmic.ro)).
 
-To run it, just pass in the os you are running and the installation directory:
+Then you can easily install micro:
 
-```
-$ ./install_micro.sh linux64 ~/bin
-```
+    $ curl https://getmic.ro | bash
 
-or if you don't want to download the script:
+The script will install the micro binary to the current directory.
 
-```
-$ curl -sL https://gist.githubusercontent.com/zyedidia/d4acfcc6acf2d0d75e79004fa5feaf24/raw/a43e603e62205e1074775d756ef98c3fc77f6f8d/install_micro.sh | bash -s linux64 ~/bin
-```
+See the [Github page](https://github.com/benweissmann/getmic.ro) for more information.
 
 ## Package Managers
 
