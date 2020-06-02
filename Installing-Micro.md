@@ -62,6 +62,18 @@ apt update
 apt install micro
 ```
 
+#### pkgsrc
+
+On NetBSD or any other [pkgsrc](http://www.pkgsrc.org/)-supported platform
+like Illumos, Linux, or macOS micro can be installed from source:
+
+    $ cd /usr/pkgsrc/editors/micro
+    $ bmake install
+
+Or binary package, if available:
+
+    $ pkg_add micro
+
 ## Makefile
 
 The Makefile (which can be viewed [here](https://github.com/zyedidia/micro/blob/master/Makefile)) tries to be as simple as possible.
