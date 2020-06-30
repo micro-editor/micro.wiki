@@ -10,14 +10,18 @@ The following items are listed in order of priority.
     * Modes. Keybindings can be defined so they only take effect if a certain mode is active or inactive.
     * Vim keybindings plugin.
         * With the above features, the basics should be easy to implement.
-        * Properly replicating the behavior of `.`, undo/redo, and macros will take more work.
+        * Properly replicating the behavior of `.`, `Ctrl-o` (in normal mode), undo/redo, text objects, and macros will take more work.
 
-2. Better syntax highlighting
+2. Indentation-aware editing
+    * Very simple rules for defining when text should be auto-indented (for example, increase indent level after `{` and decrease after `}`).
+    * Ideally this will allow micro to place the cursor and paste (possibly more actions too) at the correct indentation level.
+
+3. Better syntax highlighting
     * Look into improvements to the current system, especially improving correctness of regions.
     * Use tree-sitter (preliminary PR: #1466)
         * This dependency will require cgo and make cross compiling more difficult.
         * For incremental parsing, we will need to update the Go binding of tree-sitter to allow using a Go closure as a C function pointer.
         * Tree-sitter does not highlight that many languages, so the existing syntax highlighter will remain as a fallback (also for people who don't like cgo).
 
-3. Language-server protocol support
+4. Language-server protocol support
     * Haven't looked into this yet.
